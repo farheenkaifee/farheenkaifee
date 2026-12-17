@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hi, I'm Farheen Kaifee 👋
 
-<!--
-**farheenkaifee/farheenkaifee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer | MCA Graduate | Technology Enthusiast
 
-Here are some ideas to get you started:
+I'm a software developer interested in building practical applications and solving real-world problems through technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Technologies & Tools
+
+- Python
+- JavaScript
+- React.js
+- Node.js & Express.js
+- PHP
+- MongoDB
+- MySQL
+- Git & GitHub
+
+### Featured Projects
+
+- **PeopleDesk** – Employee Management System built using MERN Stack.
+- **Project Management Tool** – Project Management System using MERN Stack.
+- **Pipeline Analysis Software** – Engineering calculations and simulation using Python.
+
+### Currently Learning
+- Python Development
+- Simulation and Engineering Applications
+- Backend Development
+
+### Connect With Me
+- LinkedIn: https://in.linkedin.com/in/farheen-kaifee-068667278
+- GitHub: https://github.com/farheenkaifee
+
+Thanks for visiting my profile! 😊
